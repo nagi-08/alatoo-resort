@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>АЛА-ТОО АЛЬП — Горнолыжный курорт и альпинистский лагерь (Кыргызстан)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header (Pure CSS mobile menu toggle) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 20h18L14 6l-3.5 6L8 8z" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">АЛА-ТОО АЛЬП</span>
+          <span class="brand-sub">Тянь-Шань · 2 350–3 450 м</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="vh" aria-label="Переключить меню" />
+
+      <ul class="nav-links">
+        <li><a href="#home">Главная</a></li>
+        <li><a href="#slopes">Трассы и подъёмники</a></li>
+        <li><a href="#alpine">Альпинизм</a></li>
+        <li><a href="#rental">Прокат</a></li>
+        <li><a href="#stays">Проживание</a></li>
+        <li><a href="#weather">Погода и камеры</a></li>
+        <li><a href="#apres">Кухня и баня</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <a href="#calculator" class="calc-pill">
+          <span>Калькулятор в сомах</span>
+        </a>
+        <label for="nav-toggle" class="menu-toggle" aria-label="Открыть меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero / Главная -->
+  <section class="hero" id="home">
+    <img src="assets/hero-resort.jpg" alt="Горнолыжный курорт и альплагерь Ала-Тоо Альп в горах Тянь-Шаня" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="snowfall" aria-hidden="true"></div>
+
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        <span>Сезон 2026/2027 открыт · Расчёт и бронирование в кыргызских сомах (KGS)</span>
+      </div>
+
+      <h1>Высокогорный курорт и альпинистский лагерь в сердце Тянь-Шаня</h1>
+      <p class="hero-lead">
+        28 км подготовленных трасс, фрирайд-зоны с перепадом высот 1 100 м, сертифицированные маршруты
+        восхождений, тёплые шале, этно-юрты и горная баня — всё с прозрачным расчётом в сомах.
+      </p>
+
+      <div class="hero-cta-row">
+        <a href="#calculator" class="btn btn-primary">Рассчитать поездку в сомах</a>
+        <a href="#weather" class="btn btn-glass">Смотреть веб-камеры и погоду</a>
+        <a href="#alpine" class="btn btn-glass">Маршруты восхождений</a>
+      </div>
+
+      <div class="telemetry-grid">
+        <div class="telemetry-card">
+          <div class="telemetry-label">Вершина 3 450 м</div>
+          <div class="telemetry-value num">-13 °C</div>
+          <div class="telemetry-note">Ясно, ветер 9 м/с</div>
+        </div>
+        <div class="telemetry-card">
+          <div class="telemetry-label">База 2 350 м</div>
+          <div class="telemetry-value num">-4 °C</div>
+          <div class="telemetry-note">Свежий вельвет</div>
+        </div>
+        <div class="telemetry-card">
+          <div class="telemetry-label">Снежный покров</div>
+          <div class="telemetry-value num">165 см</div>
+          <div class="telemetry-note">+12 см за 24 часа</div>
+        </div>
+        <div class="telemetry-card">
+          <div class="telemetry-label">Трассы и подъёмники</div>
+          <div class="telemetry-value num">14 / 16 · 5 / 5</div>
+          <div class="telemetry-note">Работают до 17:00</div>
+        </div>
+        <div class="telemetry-card">
+          <div class="telemetry-label">Ски-пасс от</div>
+          <div class="telemetry-value num">1 500 сом</div>
+          <div class="telemetry-note">Взрослый от 2 400 сом</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dual Identity Overview -->
+  <section class="section" style="padding-bottom: 32px;">
+    <div class="container">
+      <div class="dual-cards">
+        <div class="feature-banner">
+          <div>
+            <div class="feature-banner-top">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 20L12 4l10 16H2z" />
+                  <path d="M8 14l4 2 4-3" />
+                </svg>
+              </div>
+              <div>
+                <span class="eyebrow" style="margin-bottom: 2px;">Горнолыжный кластер</span>
+                <h3>Трассы для любого уровня</h3>
+              </div>
+            </div>
+            <p class="section-desc" style="margin-top: 12px;">
+              Широкие учебные выкаты на базе, скоростные красные спуски сквозь тянь-шаньские ели, сноупарк и
+              фрирайд-кулуары от 3 450 м до 2 350 м.
+            </p>
+          </div>
+          <div class="feature-stats">
+            <span><strong>28 км</strong> трасс</span>
+            <span><strong>5</strong> канатных дорог</span>
+            <span><strong>1 100 м</strong> перепад</span>
+          </div>
+        </div>
+
+        <div class="feature-banner">
+          <div>
+            <div class="feature-banner-top">
+              <div class="feature-icon amber" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2L4 20h16L12 2z" />
+                  <path d="M12 2v18" />
+                </svg>
+              </div>
+              <div>
+                <span class="eyebrow" style="color: var(--amber); margin-bottom: 2px;">Альпинистский лагерь</span>
+                <h3>Ски-тур, ледолазание и гиды</h3>
+              </div>
+            </div>
+            <p class="section-desc" style="margin-top: 12px;">
+              Тёплые приюты, сушилки для ботинок, ледодром на замёрзшем водопаде, лавинный чекпоинт и выходы с
+              гидами на вершины 3 800–4 250 м.
+            </p>
+          </div>
+          <div class="feature-stats">
+            <span><strong>6</strong> альп-маршрутов</span>
+            <span><strong>1Б–3Б</strong> категории</span>
+            <span><strong>Ратрак</strong> заброска</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Slopes & Lifts / Трассы и подъёмники (Pure CSS Filtering) -->
+  <section class="section section-alt" id="slopes">
+    <div class="container">
+      <!-- Pure CSS radio controls for filtering -->
+      <input type="radio" name="trail-filter" id="tf-all" class="vh" checked />
+      <input type="radio" name="trail-filter" id="tf-green" class="vh" />
+      <input type="radio" name="trail-filter" id="tf-blue" class="vh" />
+      <input type="radio" name="trail-filter" id="tf-red" class="vh" />
+      <input type="radio" name="trail-filter" id="tf-black" class="vh" />
+
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Трассы, канатные дороги и тарифы</span>
+          <h2>Трассы и подъёмники</h2>
+          <p class="section-desc">
+            Фильтруйте трассы по уровню сложности, изучайте схему высот и сравнивайте тарифы ски-пассов в сомах.
+          </p>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Фильтр трасс по сложности">
+          <label for="tf-all" class="tab-btn">Все (8)</label>
+          <label for="tf-green" class="tab-btn">Зелёные (2)</label>
+          <label for="tf-blue" class="tab-btn">Синие (2)</label>
+          <label for="tf-red" class="tab-btn">Красные (2)</label>
+          <label for="tf-black" class="tab-btn">Чёрные / Альп (2)</label>
+        </div>
+      </div>
+
+      <div class="slopes-layout">
+        <!-- Left: Elevation Map + Photo -->
+        <div class="card">
+          <div class="trail-map-box">
+            <svg class="trail-map-svg" viewBox="0 0 760 410" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Схема высот и трасс курорта Ала-Тоо Альп">
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#0a192f" />
+                  <stop offset="65%" stop-color="#173a5e" />
+                  <stop offset="100%" stop-color="#2c5985" />
+                </linearGradient>
+                <linearGradient id="snowSlope" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#f8fafc" />
+                  <stop offset="100%" stop-color="#cbd5e1" />
+                </linearGradient>
+              </defs>
+              <rect width="760" height="410" fill="url(#skyGrad)" />
+              <polygon points="0,300 130,115 265,245 415,65 565,195 680,105 760,210 760,410 0,410" fill="#1e3c5c" opacity="0.6" />
+              <polygon points="0,355 150,240 295,185 430,80 595,215 760,315 760,410 0,410" fill="url(#snowSlope)" />
+              <polygon points="430,80 595,215 470,295 365,240" fill="#94a3b8" opacity="0.35" />
+
+              <path class="svg-trail-black" d="M430,84 C470,125 535,160 555,220 C570,265 490,300 410,330" fill="none" stroke="#18181b" stroke-width="4" stroke-dasharray="8 5" />
+              <path class="svg-trail-red" d="M430,84 C390,145 375,180 325,225 C280,265 255,305 225,355" fill="none" stroke="#dc2626" stroke-width="4.5" stroke-linecap="round" />
+              <path class="svg-trail-red" d="M325,225 C365,255 395,290 410,340" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round" />
+              <path class="svg-trail-blue" d="M300,192 C230,225 180,255 145,305 C120,338 140,360 190,365" fill="none" stroke="#2563eb" stroke-width="4.5" stroke-linecap="round" />
+              <path class="svg-trail-green" d="M165,305 C195,335 245,355 315,365" fill="none" stroke="#16a34a" stroke-width="5" stroke-linecap="round" />
+
+              <line x1="210" y1="365" x2="310" y2="205" stroke="#0284c7" stroke-width="2.5" stroke-dasharray="4 3" />
+              <line x1="310" y1="205" x2="430" y2="84" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="4 3" />
+              <line x1="165" y1="365" x2="165" y2="305" stroke="#16a34a" stroke-width="2" />
+
+              <g>
+                <circle cx="430" cy="84" r="7" fill="#f59e0b" stroke="#fff" stroke-width="2.5" />
+                <rect x="444" y="64" width="152" height="32" rx="8" fill="#081221" opacity="0.88" />
+                <text x="454" y="84" fill="#fff" font-size="12" font-weight="700" font-family="Montserrat, sans-serif">Пик Панорама · 3 450 м</text>
+              </g>
+              <g>
+                <circle cx="310" cy="205" r="7" fill="#0ea5e9" stroke="#fff" stroke-width="2.5" />
+                <rect x="135" y="180" width="160" height="32" rx="8" fill="#081221" opacity="0.88" />
+                <text x="145" y="200" fill="#fff" font-size="12" font-weight="700" font-family="Montserrat, sans-serif">Плато Тянь-Шань · 2 850 м</text>
+              </g>
+              <g>
+                <circle cx="210" cy="365" r="7" fill="#22c55e" stroke="#fff" stroke-width="2.5" />
+                <rect x="224" y="352" width="176" height="32" rx="8" fill="#081221" opacity="0.9" />
+                <text x="234" y="372" fill="#fff" font-size="12" font-weight="700" font-family="Montserrat, sans-serif">Базовый лагерь · 2 350 м</text>
+              </g>
+            </svg>
+            <div class="trail-map-legend">
+              <span class="legend-item"><span class="dot dot-green"></span>Зелёные (новички)</span>
+              <span class="legend-item"><span class="dot dot-blue"></span>Синие (средние)</span>
+              <span class="legend-item"><span class="dot dot-red"></span>Красные (сложные)</span>
+              <span class="legend-item"><span class="dot dot-black"></span>Чёрные / Фрирайд и альп</span>
+            </div>
+          </div>
+
+          <div style="margin-top: 16px; display: grid; grid-template-columns: 120px 1fr; gap: 14px; align-items: center; padding: 14px;">
+            <img src="assets/slopes-lifts.jpg" alt="Ратраченный склон и кресельный подъёмник" style="width: 120px; height: 84px; object-fit: cover; border-radius: 10px;" />
+            <div>
+              <strong style="font-size: 0.95rem;">Ежедневный ратрак и лавинный контроль</strong>
+              <p style="margin: 4px 0 0; font-size: 0.84rem; color: var(--ink-muted);">
+                Служба безопасности курорта проводит утреннюю обработку трасс в 06:00 и проверяет фрирайд-сектора до
+                открытия гондолы в 08:30.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Static Trails List filtered via pure CSS -->
+        <div class="card card-pad">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+            <h3 style="font-size: 1.1rem;">Актуальный список трасс</h3>
+            <span class="num" style="font-size: 0.82rem; color: var(--ink-muted);">Сезон 2026/27</span>
+          </div>
+          <div class="trails-list">
+            <div class="trail-row" data-level="green">
+              <div class="trail-main">
+                <span class="trail-badge badge-green">01</span>
+                <div>
+                  <div class="trail-title">Первый снег (Учебная)</div>
+                  <div class="trail-meta num">Зелёная · Длина 1.4 км · Перепад 160 м</div>
+                </div>
+              </div>
+              <span class="status-pill status-open">Открыта</span>
+            </div>
+
+            <div class="trail-row" data-level="green">
+              <div class="trail-main">
+                <span class="trail-badge badge-green">02</span>
+                <div>
+                  <div class="trail-title">Еловая поляна</div>
+                  <div class="trail-meta num">Зелёная · Длина 2.1 км · Перепад 240 м</div>
+                </div>
+              </div>
+              <span class="status-pill status-open">Открыта</span>
+            </div>
+
+            <div class="trail-row" data-level="blue">
+              <div class="trail-main">
+                <span class="trail-badge badge-blue">03</span>
+                <div>
+                  <div class="trail-title">Плато Тянь-Шань</div>
+                  <div class="trail-meta num">Синяя · Длина 3.6 км · Перепад 500 м</div>
+                </div>
+              </div>
+              <span class="status-pill status-open">Открыта</span>
+            </div>
+
+            <div class="trail-row" data-level="blue">
+              <div class="trail-main">
+                <span class="trail-badge badge-blue">04</span>
+                <div>
+                  <div class="trail-title">Каракол Панорама</div>
+                  <div class="trail-meta num">Синяя · Длина 4.2 км · Перепад 610 м</div>
+                </div>
+              </div>
+              <span class="status-pill status-open">Открыта</span>
+            </div>
+
+            <div class="trail-row" data-level="red">
+              <div class="trail-main">
+                <span class="trail-badge badge-red">05</span>
+                <div>
+                  <div class="trail-title">Гребень Восточный</div>
+                  <div class="trail-meta num">Красная · Длина 3.8 км · Перепад 740 м</div>
+                </div>
+              </div>
+              <span class="status-pill status-open">Открыта</span>
+            </div>
+
+            <div class="trail-row" data-level="red">
+              <div class="trail-main">
+                <span class="trail-badge badge-red">06</span>
+                <div>
+                  <div class="trail-title">Скоростной спуск «Ала-Тоо»</div>
+                  <div class="trail-meta num">Красная · Длина 5.1 км · Перепад 980 м</div>
+                </div>
+              </div>
+              <span class="status-pill status-open">Открыта</span>
+            </div>
+
+            <div class="trail-row" data-level="black">
+              <div class="trail-main">
+                <span class="trail-badge badge-black">07</span>
+                <div>
+                  <div class="trail-title">Кулуар Северный (Фрирайд)</div>
+                  <div class="trail-meta num">Чёрная · Длина 4.4 км · Перепад 1 100 м</div>
+                </div>
+              </div>
+              <span class="status-pill status-open">По пропуску</span>
+            </div>
+
+            <div class="trail-row" data-level="black">
+              <div class="trail-main">
+                <span class="trail-badge badge-black">08</span>
+                <div>
+                  <div class="trail-title">Альп-траверс «Ледник 3450»</div>
+                  <div class="trail-meta num">Альп-маршрут · Длина 6.0 км · Перепад 1 100 м</div>
+                </div>
+              </div>
+              <span class="status-pill status-wind">С гидом до 15:30</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lifts Status -->
+      <div style="margin-top: 40px;">
+        <h3 style="font-size: 1.25rem; margin-bottom: 14px;">Статус подъёмников и забросок</h3>
+        <div class="lifts-grid">
+          <div class="lift-card">
+            <div class="lift-head">
+              <div>
+                <div class="lift-name">1. Гондола «Тянь-Шань»</div>
+                <div class="lift-type">8-местные кабины · 2 350 → 2 850 м</div>
+              </div>
+              <span class="status-pill status-open">Открыт</span>
+            </div>
+            <div class="lift-specs num"><span>Время: 7 мин</span><span>2 400 чел/час</span></div>
+          </div>
+
+          <div class="lift-card">
+            <div class="lift-head">
+              <div>
+                <div class="lift-name">2. Кресельный «Пик Панорама»</div>
+                <div class="lift-type">6-местный с колпаком · 2 850 → 3 450 м</div>
+              </div>
+              <span class="status-pill status-open">Открыт</span>
+            </div>
+            <div class="lift-specs num"><span>Время: 8 мин</span><span>2 100 чел/час</span></div>
+          </div>
+
+          <div class="lift-card">
+            <div class="lift-head">
+              <div>
+                <div class="lift-name">3. Кресельный «Еловый хребет»</div>
+                <div class="lift-type">4-местный · 2 350 → 2 980 м</div>
+              </div>
+              <span class="status-pill status-open">Открыт</span>
+            </div>
+            <div class="lift-specs num"><span>Время: 9 мин</span><span>1 800 чел/час</span></div>
+          </div>
+
+          <div class="lift-card">
+            <div class="lift-head">
+              <div>
+                <div class="lift-name">4. Бугель «Учебный»</div>
+                <div class="lift-type">Т-образный · 2 350 → 2 510 м</div>
+              </div>
+              <span class="status-pill status-open">Открыт</span>
+            </div>
+            <div class="lift-specs num"><span>Время: 3 мин</span><span>900 чел/час</span></div>
+          </div>
+
+          <div class="lift-card">
+            <div class="lift-head">
+              <div>
+                <div class="lift-name">5. Альп-бугель «Ледник»</div>
+                <div class="lift-type">Доступ к маршрутам · 3 150 → 3 450 м</div>
+              </div>
+              <span class="status-pill status-wind">До 15:30</span>
+            </div>
+            <div class="lift-specs num"><span>Время: 4 мин</span><span>750 чел/час</span></div>
+          </div>
+
+          <div class="lift-card">
+            <div class="lift-head">
+              <div>
+                <div class="lift-name">6. Ратрак-заброска «Ски-тур»</div>
+                <div class="lift-type">Выезд 08:00 / 12:30 · до 3 680 м</div>
+              </div>
+              <span class="status-pill status-open">По записи</span>
+            </div>
+            <div class="lift-specs num"><span>До 12 чел</span><span>С гидом</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ski-pass Tariffs in KGS -->
+      <div style="margin-top: 44px;">
+        <h3 style="font-size: 1.25rem; margin-bottom: 14px;">Тарифы ски-пассов (в сомах)</h3>
+        <div class="skipass-grid">
+          <div class="price-card">
+            <div>
+              <div class="gear-cat">Будни</div>
+              <h4 style="margin: 6px 0;">Дневной ски-пасс</h4>
+              <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 0;">Безлимит на все канатные дороги с 08:30 до 17:00.</p>
+            </div>
+            <div>
+              <div class="price-tag num">2 400 сом <span class="price-unit">/ день</span></div>
+              <a href="#calculator" class="btn btn-outline btn-sm" style="width: 100%; margin-top: 12px;">Рассчитать в сомах</a>
+            </div>
+          </div>
+
+          <div class="price-card featured">
+            <div>
+              <div class="gear-cat">Выходные и праздники</div>
+              <h4 style="margin: 6px 0;">Выходной ски-пасс</h4>
+              <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 0;">Полный доступ ко всем зонам и вечерний выкат до 19:00.</p>
+            </div>
+            <div>
+              <div class="price-tag num">2 900 сом <span class="price-unit">/ день</span></div>
+              <a href="#calculator" class="btn btn-primary btn-sm" style="width: 100%; margin-top: 12px;">Рассчитать в сомах</a>
+            </div>
+          </div>
+
+          <div class="price-card">
+            <div>
+              <div class="gear-cat">Полдня (с 13:00)</div>
+              <h4 style="margin: 6px 0;">Дневной полудень</h4>
+              <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 0;">Удобно для дня заезда, учёбы или спокойного катания.</p>
+            </div>
+            <div>
+              <div class="price-tag num">1 700 сом <span class="price-unit">/ полдня</span></div>
+              <a href="#calculator" class="btn btn-outline btn-sm" style="width: 100%; margin-top: 12px;">Рассчитать в сомах</a>
+            </div>
+          </div>
+
+          <div class="price-card">
+            <div>
+              <div class="gear-cat">Альпинизм + Ски-тур</div>
+              <h4 style="margin: 6px 0;">Альп-пропуск + Ратрак</h4>
+              <p style="font-size: 0.85rem; color: var(--ink-muted); margin: 0;">Подъём гондолой + 1 заброска ратраком к старту альп-маршрутов.</p>
+            </div>
+            <div>
+              <div class="price-tag num">4 200 сом <span class="price-unit">/ день</span></div>
+              <a href="#calculator" class="btn btn-outline btn-sm" style="width: 100%; margin-top: 12px;">Рассчитать в сомах</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SECTION: Alpine Routes & Camp / Альпинистский лагерь и восхождения -->
+  <section class="section" id="alpine">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow" style="color: var(--amber);">Высокогорный альпинистский лагерь</span>
+          <h2>Альп-маршруты и ледолазание</h2>
+          <p class="section-desc">
+            Программы с сертифицированными горными гидами Кыргызской ассоциации горных гидов (KMGA) — от первого
+            выхода в кошках до технических гребней.
+          </p>
+        </div>
+      </div>
+
+      <div class="alpine-grid">
+        <article class="alpine-card">
+          <div class="alpine-top">
+            <span class="grade-badge grade-1b">1Б · Новичок</span>
+            <span class="num" style="font-size: 0.85rem; color: var(--ink-muted);">3 890 м</span>
+          </div>
+          <h3>Пик Учитель (классика)</h3>
+          <p>Идеальное первое зимнее восхождение: снежно-осыпной гребень, обучение технике ходьбы в кошках и связках.</p>
+          <div class="alpine-meta num">
+            <span>Время: 6–7 часов</span>
+            <span>Набор: +540 м</span>
+          </div>
+          <div class="alpine-price-row">
+            <strong class="num">6 500 сом <span class="price-unit">/ чел в группе</span></strong>
+            <a href="#calculator" class="btn btn-outline btn-sm">В калькулятор</a>
+          </div>
+        </article>
+
+        <article class="alpine-card">
+          <div class="alpine-top">
+            <span class="grade-badge grade-ice">Ледодром</span>
+            <span class="num" style="font-size: 0.85rem; color: var(--ink-muted);">3 200 м</span>
+          </div>
+          <h3>Ледопад «Хрустальный каскад»</h3>
+          <p>Занятия на 35-метровом замёрзшем водопаде с верхней страховкой. Ледовые инструменты и кошки включены.</p>
+          <div class="alpine-meta num">
+            <span>Время: 4 часа</span>
+            <span>Индивид / мини-группа</span>
+          </div>
+          <div class="alpine-price-row">
+            <strong class="num">4 800 сом <span class="price-unit">/ занятие</span></strong>
+            <a href="#calculator" class="btn btn-outline btn-sm">В калькулятор</a>
+          </div>
+        </article>
+
+        <article class="alpine-card">
+          <div class="alpine-top">
+            <span class="grade-badge grade-2b">2Б · Продвинутый</span>
+            <span class="num" style="font-size: 0.85rem; color: var(--ink-muted);">4 150 м</span>
+          </div>
+          <h3>Пик Корона Снежная</h3>
+          <p>Комбинированный снежно-ледовый маршрут по северному ребру с панорамой на озеро Иссык-Куль и хребет Терскей.</p>
+          <div class="alpine-meta num">
+            <span>Время: 9 часов</span>
+            <span>Набор: +800 м</span>
+          </div>
+          <div class="alpine-price-row">
+            <strong class="num">9 500 сом <span class="price-unit">/ с гидом</span></strong>
+            <a href="#calculator" class="btn btn-outline btn-sm">В калькулятор</a>
+          </div>
+        </article>
+
+        <article class="alpine-card">
+          <div class="alpine-top">
+            <span class="grade-badge grade-tour">Ски-тур + Бэккантри</span>
+            <span class="num" style="font-size: 0.85rem; color: var(--ink-muted);">3 680 м</span>
+          </div>
+          <h3>Перевал «Джаз-Терек»</h3>
+          <p>Нетронутая целина вдали от канаток: 2.5 часа подъёма на камусах и спуск 1 300 м по пухляку к базе.</p>
+          <div class="alpine-meta num">
+            <span>Время: 5 часов</span>
+            <span>Лавинный тест 100%</span>
+          </div>
+          <div class="alpine-price-row">
+            <strong class="num">7 200 сом <span class="price-unit">/ день</span></strong>
+            <a href="#calculator" class="btn btn-outline btn-sm">В калькулятор</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipment Rental / Прокат снаряжения -->
+  <section class="section section-alt" id="rental">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Ски-сервис и экипировка</span>
+          <h2>Прокат снаряжения</h2>
+          <p class="section-desc">
+            Обновлённая линейка горных лыж, сноубордов, ски-тур комплектов и сертифицированного альпинистского железа.
+            Все цены указаны в сомах за 1 день аренды.
+          </p>
+        </div>
+      </div>
+
+      <div class="rental-hero-split">
+        <div class="photo-frame">
+          <img src="assets/gear-rental.jpg" alt="Мастерская проката горнолыжного и альпинистского снаряжения" />
+          <div class="photo-caption">
+            <strong>Сервис-центр у нижней станции гондолы:</strong> сушка ботинок озоном, бесплатный локер при аренде от 3 дней.
+          </div>
+        </div>
+
+        <div class="card card-pad" style="display: flex; flex-direction: column; justify-content: center; gap: 16px;">
+          <h3 style="font-size: 1.35rem;">Что входит в аренду на базе</h3>
+          <p style="margin: 0; color: var(--ink-muted);">
+            Подбор инвентаря по росту, весу и уровню катания занимает 10 минут. Для восходителей проводим бесплатную
+            проверку лавинных датчиков перед выходом в ущелье.
+          </p>
+          <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;">
+            <div style="background: var(--bg); padding: 14px; border-radius: 12px; border: 1px solid var(--border);">
+              <strong class="num" style="color: var(--accent);">1 200 сом</strong>
+              <div style="font-size: 0.84rem; color: var(--ink-muted);">Комплект лыж Стандарт / день</div>
+            </div>
+            <div style="background: var(--bg); padding: 14px; border-radius: 12px; border: 1px solid var(--border);">
+              <strong class="num" style="color: var(--accent);">1 600 сом</strong>
+              <div style="font-size: 0.84rem; color: var(--ink-muted);">Альп-набор: кошки + ледоруб</div>
+            </div>
+            <div style="background: var(--bg); padding: 14px; border-radius: 12px; border: 1px solid var(--border);">
+              <strong class="num" style="color: var(--accent);">650 сом</strong>
+              <div style="font-size: 0.84rem; color: var(--ink-muted);">Детский комплект / день</div>
+            </div>
+            <div style="background: var(--bg); padding: 14px; border-radius: 12px; border: 1px solid var(--border);">
+              <strong class="num" style="color: var(--accent);">0 сом</strong>
+              <div style="font-size: 0.84rem; color: var(--ink-muted);">Подгонка креплений и палки</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rental-grid">
+        <div class="gear-card">
+          <div>
+            <div class="gear-cat">Горные лыжи</div>
+            <h3>Комплект лыжи «Стандарт»</h3>
+            <ul class="gear-list">
+              <li>Трассовые лыжи (новичок–средний)</li>
+              <li>Тёплые 4-клипсовые ботинки</li>
+              <li>Алюминиевые палки и подгонка</li>
+            </ul>
+          </div>
+          <div class="gear-footer">
+            <div><strong class="num" style="font-size: 1.08rem;">1 200 сом</strong> <span style="font-size: 0.78rem; color: var(--ink-muted);">/ день</span></div>
+            <a href="#calculator" class="btn btn-outline btn-sm">Выбрать в смете</a>
+          </div>
+        </div>
+
+        <div class="gear-card">
+          <div>
+            <div class="gear-cat">Фрирайд / Эксперт</div>
+            <h3>Лыжи «Pro Freeride»</h3>
+            <ul class="gear-list">
+              <li>Широкая талия 104–112 мм для целины</li>
+              <li>Ботинки жёсткостью 110–130</li>
+              <li>Карбоновые палки + парафин</li>
+            </ul>
+          </div>
+          <div class="gear-footer">
+            <div><strong class="num" style="font-size: 1.08rem;">1 900 сом</strong> <span style="font-size: 0.78rem; color: var(--ink-muted);">/ день</span></div>
+            <a href="#calculator" class="btn btn-outline btn-sm">Выбрать в смете</a>
+          </div>
+        </div>
+
+        <div class="gear-card">
+          <div>
+            <div class="gear-cat">Сноуборд</div>
+            <h3>Сноуборд комплект</h3>
+            <ul class="gear-list">
+              <li>Доска All-Mountain / Freeride</li>
+              <li>Ботинки с быстрой шнуровкой BOA</li>
+              <li>Крепления под ваш угол стойки</li>
+            </ul>
+          </div>
+          <div class="gear-footer">
+            <div><strong class="num" style="font-size: 1.08rem;">1 300 сом</strong> <span style="font-size: 0.78rem; color: var(--ink-muted);">/ день</span></div>
+            <a href="#calculator" class="btn btn-outline btn-sm">Выбрать в смете</a>
+          </div>
+        </div>
+
+        <div class="gear-card">
+          <div>
+            <div class="gear-cat">Ски-тур</div>
+            <h3>Ски-тур комплект</h3>
+            <ul class="gear-list">
+              <li>Облегчённые лыжи с пинами</li>
+              <li>Камусы и кошки для лыж</li>
+              <li>Ботинки с режимом ходьбы</li>
+            </ul>
+          </div>
+          <div class="gear-footer">
+            <div><strong class="num" style="font-size: 1.08rem;">2 500 сом</strong> <span style="font-size: 0.78rem; color: var(--ink-muted);">/ день</span></div>
+            <a href="#calculator" class="btn btn-outline btn-sm">Выбрать в смете</a>
+          </div>
+        </div>
+
+        <div class="gear-card">
+          <div>
+            <div class="gear-cat">Альпинизм</div>
+            <h3>Альпинистский набор</h3>
+            <ul class="gear-list">
+              <li>Кошки 12-зубые и ледоруб</li>
+              <li>Страховочная система и карабины</li>
+              <li>Каска сертифицированная UIAA</li>
+            </ul>
+          </div>
+          <div class="gear-footer">
+            <div><strong class="num" style="font-size: 1.08rem;">1 600 сом</strong> <span style="font-size: 0.78rem; color: var(--ink-muted);">/ день</span></div>
+            <a href="#calculator" class="btn btn-outline btn-sm">Выбрать в смете</a>
+          </div>
+        </div>
+
+        <div class="gear-card">
+          <div>
+            <div class="gear-cat">Безопасность</div>
+            <h3>Лавинный комплект</h3>
+            <ul class="gear-list">
+              <li>3-антенный цифровой бипер</li>
+              <li>Телескопический лавинный щуп</li>
+              <li>Складная алюминиевая лопата</li>
+            </ul>
+          </div>
+          <div class="gear-footer">
+            <div><strong class="num" style="font-size: 1.08rem;">900 сом</strong> <span style="font-size: 0.78rem; color: var(--ink-muted);">/ день</span></div>
+            <a href="#calculator" class="btn btn-outline btn-sm">Выбрать в смете</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Accommodation / Проживание -->
+  <section class="section" id="stays">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Горный отель, шале и альпинистский приют</span>
+          <h2>Проживание на курорте</h2>
+          <p class="section-desc">
+            Выбирайте формат под ваш стиль отдыха: от панорамных барн-шале и утеплённых кыргызских юрт до
+            функционального альпинистского приюта у старта маршрутов.
+          </p>
+        </div>
+      </div>
+
+      <div class="stays-grid">
+        <div class="stay-card">
+          <div class="stay-media">
+            <img src="assets/chalets-stay.jpg" alt="Барн-шале Ала-Тоо" />
+            <span class="stay-tag">До 4 гостей · 68 м²</span>
+          </div>
+          <div class="stay-body">
+            <div>
+              <h3 style="font-size: 1.15rem; margin-bottom: 6px;">Барн-шале «Ала-Тоо»</h3>
+              <p style="font-size: 0.86rem; color: var(--ink-muted); margin: 0 0 12px;">
+                Панорамное остекление на хребет, дровяной камин, тёплые полы и приватная терраса среди елей.
+              </p>
+              <div class="stay-amenities">
+                <span class="chip">Камин</span><span class="chip">Сауна рядом</span><span class="chip">Завтрак</span><span class="chip">Ski-in/out</span>
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 12px; border-top: 1px solid var(--border);">
+              <div><strong class="num" style="font-size: 1.15rem; color: var(--navy);">14 500 сом</strong> <span style="font-size: 0.8rem; color: var(--ink-muted);">/ ночь</span></div>
+              <a href="#calculator" class="btn btn-outline btn-sm">В смету</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="stay-card">
+          <div class="stay-media">
+            <img src="assets/hero-resort.jpg" alt="Утеплённая этно-юрта Хан-Тенгри" />
+            <span class="stay-tag">До 4 гостей · Этно-комфорт</span>
+          </div>
+          <div class="stay-body">
+            <div>
+              <h3 style="font-size: 1.15rem; margin-bottom: 6px;">Этно-юрта «Хан-Тенгри»</h3>
+              <p style="font-size: 0.86rem; color: var(--ink-muted); margin: 0 0 12px;">
+                Традиционный кыргызский стиль: многослойный войлок, тёплый пол, своя печь и панорамный тундук.
+              </p>
+              <div class="stay-amenities">
+                <span class="chip">Тёплый пол</span><span class="chip">Своя печь</span><span class="chip">Чай и боорсоки</span>
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 12px; border-top: 1px solid var(--border);">
+              <div><strong class="num" style="font-size: 1.15rem; color: var(--navy);">8 500 сом</strong> <span style="font-size: 0.8rem; color: var(--ink-muted);">/ ночь</span></div>
+              <a href="#calculator" class="btn btn-outline btn-sm">В смету</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="stay-card">
+          <div class="stay-media">
+            <img src="assets/cam-base.jpg" alt="Бутик-номер Горный отель" />
+            <span class="stay-tag">2 гостя · Бутик-отель</span>
+          </div>
+          <div class="stay-body">
+            <div>
+              <h3 style="font-size: 1.15rem; margin-bottom: 6px;">Номер «Горный отель»</h3>
+              <p style="font-size: 0.86rem; color: var(--ink-muted); margin: 0 0 12px;">
+                Светлый номер в главном корпусе в 40 метрах от гондолы с собственным сушильным шкафом и завтраком.
+              </p>
+              <div class="stay-amenities">
+                <span class="chip">40 м до гондолы</span><span class="chip">Завтрак включён</span><span class="chip">Wi-Fi</span>
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 12px; border-top: 1px solid var(--border);">
+              <div><strong class="num" style="font-size: 1.15rem; color: var(--navy);">9 800 сом</strong> <span style="font-size: 0.8rem; color: var(--ink-muted);">/ ночь</span></div>
+              <a href="#calculator" class="btn btn-outline btn-sm">В смету</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="stay-card">
+          <div class="stay-media">
+            <img src="assets/slopes-lifts.jpg" alt="Альпинистский приют Базовый" />
+            <span class="stay-tag">Альп-приют · 1 место</span>
+          </div>
+          <div class="stay-body">
+            <div>
+              <h3 style="font-size: 1.15rem; margin-bottom: 6px;">Альп-приют «Базовый»</h3>
+              <p style="font-size: 0.86rem; color: var(--ink-muted); margin: 0 0 12px;">
+                Тёплый 4-местный модуль для альпинистов: кают-компания, сушилка для ботинок и ранний завтрак в 05:30.
+              </p>
+              <div class="stay-amenities">
+                <span class="chip">Ранний завтрак</span><span class="chip">Сушилка</span><span class="chip">Брифинг гидов</span>
+              </div>
+            </div>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 12px; border-top: 1px solid var(--border);">
+              <div><strong class="num" style="font-size: 1.15rem; color: var(--navy);">2 800 сом</strong> <span style="font-size: 0.8rem; color: var(--ink-muted);">/ место</span></div>
+              <a href="#calculator" class="btn btn-outline btn-sm">В смету</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Weather & Webcams / Погода и веб-камеры (Pure CSS Camera Switcher) -->
+  <section class="section section-dark" id="weather">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Метеосводка и прямая трансляция</span>
+          <h2>Погода и веб-камеры</h2>
+          <p class="section-desc">
+            Данные высокогорных метеодатчиков на трёх отметках высоты и 4 онлайн-камеры курорта без единой строки JS.
+          </p>
+        </div>
+      </div>
+
+      <div class="weather-cams-grid">
+        <div>
+          <div class="weather-zones">
+            <div class="zone-card">
+              <div>
+                <div class="zone-alt">Вершина · 3 450 м</div>
+                <div style="font-weight: 700; font-size: 1.05rem; margin: 2px 0;">Пик Панорама</div>
+                <div style="font-size: 0.84rem; color: rgba(255,255,255,0.72);">Ветер: 9 м/с СЗ · Видимость: 15 км · Снег: 185 см</div>
+              </div>
+              <div class="zone-temp num">-13 °C</div>
+            </div>
+
+            <div class="zone-card">
+              <div>
+                <div class="zone-alt">Средняя станция · 2 850 м</div>
+                <div style="font-weight: 700; font-size: 1.05rem; margin: 2px 0;">Плато Тянь-Шань</div>
+                <div style="font-size: 0.84rem; color: rgba(255,255,255,0.72);">Ветер: 6 м/с · Переменная облачность · Снег: 165 см</div>
+              </div>
+              <div class="zone-temp num">-8 °C</div>
+            </div>
+
+            <div class="zone-card">
+              <div>
+                <div class="zone-alt">Базовый лагерь · 2 350 м</div>
+                <div style="font-weight: 700; font-size: 1.05rem; margin: 2px 0;">Деревня шале и гондола</div>
+                <div style="font-size: 0.84rem; color: rgba(255,255,255,0.72);">Ветер: 3 м/с · Солнечно · Трассы подготовлены</div>
+              </div>
+              <div class="zone-temp num">-4 °C</div>
+            </div>
+          </div>
+
+          <div class="forecast-strip">
+            <div class="forecast-day">
+              <div style="font-size: 0.78rem; color: rgba(255,255,255,0.65);">Завтра</div>
+              <div style="font-weight: 700; margin: 4px 0;" class="num">-10 °C / -3 °C</div>
+              <div style="font-size: 0.8rem; color: var(--accent-bright);">Ясно, штиль</div>
+            </div>
+            <div class="forecast-day">
+              <div style="font-size: 0.78rem; color: rgba(255,255,255,0.65);">Послезавтра</div>
+              <div style="font-weight: 700; margin: 4px 0;" class="num">-12 °C / -5 °C</div>
+              <div style="font-size: 0.8rem; color: var(--accent-bright);">Снегопад +18 см</div>
+            </div>
+            <div class="forecast-day">
+              <div style="font-size: 0.78rem; color: rgba(255,255,255,0.65);">Через 3 дня</div>
+              <div style="font-weight: 700; margin: 4px 0;" class="num">-14 °C / -6 °C</div>
+              <div style="font-size: 0.8rem; color: var(--accent-bright);">Паудер-день</div>
+            </div>
+          </div>
+
+          <div class="avalanche-banner">
+            <strong>Лавинная обстановка: 2 / 5 (Умеренная).</strong> На трассах безопасно. При выходе за пределы
+            маркированных трасс и на альпинистские маршруты обязательны бипер, щуп и лопата.
+          </div>
+        </div>
+
+        <!-- Pure CSS Webcam Viewer -->
+        <div class="webcam-viewer">
+          <input type="radio" name="cam-pick" id="cam-1" class="vh" checked />
+          <input type="radio" name="cam-pick" id="cam-2" class="vh" />
+          <input type="radio" name="cam-pick" id="cam-3" class="vh" />
+          <input type="radio" name="cam-pick" id="cam-4" class="vh" />
+
+          <div class="webcam-screen">
+            <div class="webcam-hud-top">
+              <span class="live-badge"><span class="pulse-dot" style="background: #fff;"></span> LIVE · HD</span>
+              <span class="hud-pill num">Бишкек (UTC+6) · Поток онлайн</span>
+            </div>
+
+            <div class="webcam-slide slide-1">
+              <img src="assets/cam-summit.jpg" alt="Камера 1: Пик Панорама 3450 м" class="crop-top-bar" />
+              <div class="webcam-hud-bottom">
+                <div>
+                  <div style="font-weight: 700; font-size: 1rem;">Камера 1 · Пик Панорама (3 450 м)</div>
+                  <div style="font-size: 0.82rem; color: rgba(255,255,255,0.8);">Температура: -13 °C · Ветер: 9 м/с СЗ · Видимость: 15 км</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="webcam-slide slide-2">
+              <img src="assets/cam-base.jpg" alt="Камера 2: Базовый лагерь и гондола 2350 м" />
+              <div class="webcam-hud-bottom">
+                <div>
+                  <div style="font-weight: 700; font-size: 1rem;">Камера 2 · Базовый лагерь и гондола (2 350 м)</div>
+                  <div style="font-size: 0.82rem; color: rgba(255,255,255,0.8);">Температура: -4 °C · Ветер: 3 м/с · Очередь на гондолу: &lt; 2 мин</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="webcam-slide slide-3">
+              <img src="assets/slopes-lifts.jpg" alt="Камера 3: Склон Каракол Панорама 2850 м" />
+              <div class="webcam-hud-bottom">
+                <div>
+                  <div style="font-weight: 700; font-size: 1rem;">Камера 3 · Склон «Каракол Панорама» (2 850 м)</div>
+                  <div style="font-size: 0.82rem; color: rgba(255,255,255,0.8);">Температура: -8 °C · Ветер: 6 м/с · Снежный покров: 165 см</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="webcam-slide slide-4">
+              <img src="assets/chalets-stay.jpg" alt="Камера 4: Деревня шале и юрт 2380 м" />
+              <div class="webcam-hud-bottom">
+                <div>
+                  <div style="font-weight: 700; font-size: 1rem;">Камера 4 · Деревня шале и юрт (2 380 м)</div>
+                  <div style="font-size: 0.82rem; color: rgba(255,255,255,0.8);">Температура: -5 °C · Лёгкий мороз · Вечерняя подсветка до 19:00</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="webcam-switcher">
+            <label for="cam-1" class="cam-btn">Кам 1 · Вершина 3 450 м</label>
+            <label for="cam-2" class="cam-btn">Кам 2 · База 2 350 м</label>
+            <label for="cam-3" class="cam-btn">Кам 3 · Склон 2 850 м</label>
+            <label for="cam-4" class="cam-btn">Кам 4 · Шале и юрты</label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SECTION: Apres-Ski, Kyrgyz Cuisine & Mountain Sauna / Кухня и баня -->
+  <section class="section section-alt" id="apres">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Ресторан «Тундук» и горная баня</span>
+          <h2>Кухня Тянь-Шаня и восстановление</h2>
+          <p class="section-desc">
+            Горячие национальные блюда после спуска, травяной чай с горным мёдом и баня на берёзовых дровах с ледяной купелью.
+          </p>
+        </div>
+      </div>
+
+      <div class="apres-grid">
+        <div class="card card-pad">
+          <h3 style="font-size: 1.15rem; margin-bottom: 14px;">Меню ресторана «Тундук» (в сомах)</h3>
+          <div class="menu-list num">
+            <div class="menu-row">
+              <div><strong>Шорпо с мясом яка</strong><div class="trail-meta">Наваристый горный бульон, зелень, лепёшка</div></div>
+              <strong>480 сом</strong>
+            </div>
+            <div class="menu-row">
+              <div><strong>Лагман тянь-шаньский</strong><div class="trail-meta">Домашняя лапша, говядина, горные специи</div></div>
+              <strong>450 сом</strong>
+            </div>
+            <div class="menu-row">
+              <div><strong>Плов из узгенского риса</strong><div class="trail-meta">Подаётся с салатом ачуу-чучук</div></div>
+              <strong>520 сом</strong>
+            </div>
+            <div class="menu-row">
+              <div><strong>Горячие боорсоки с каймаком и мёдом</strong><div class="trail-meta">Идеально к чаю после трассы</div></div>
+              <strong>250 сом</strong>
+            </div>
+            <div class="menu-row">
+              <div><strong>Чайник облепихового чая с чабрецом (800 мл)</strong><div class="trail-meta">Свежие горные ягоды и апельсин</div></div>
+              <strong>280 сом</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-pad" style="display: flex; flex-direction: column; justify-content: space-between; gap: 16px;">
+          <div>
+            <span class="eyebrow" style="color: var(--amber);">Восстановление мышц</span>
+            <h3 style="font-size: 1.25rem; margin-bottom: 10px;">Кедровая баня и горная купель</h3>
+            <p style="color: var(--ink-muted); font-size: 0.92rem; margin: 0 0 14px;">
+              На берегу горного ручья на высоте 2 350 м: парная из алтайского кедра, ледяная купель под открытым небом,
+              травяной пар, полотенца и самовар с шиповником.
+            </p>
+            <div class="stay-amenities">
+              <span class="chip">До 6 человек</span>
+              <span class="chip">Купель с ручьём</span>
+              <span class="chip">Веники в наличии</span>
+            </div>
+          </div>
+          <div style="background: var(--bg); border: 1px solid var(--border); border-radius: 14px; padding: 16px; display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+            <div>
+              <div style="font-size: 0.82rem; color: var(--ink-muted);">Аренда бани на компанию (2 часа)</div>
+              <strong class="num" style="font-size: 1.35rem; color: var(--navy);">4 000 сом</strong>
+            </div>
+            <a href="#calculator" class="btn btn-primary btn-sm">Добавить в расчёт</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pure CSS Som Calculator / Калькулятор поездки в сомах -->
+  <section class="section" id="calculator">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Калькулятор на чистом CSS · 0% JavaScript</span>
+          <h2>Калькулятор поездки в сомах (сом / KGS)</h2>
+          <p class="section-desc">
+            Выбирайте длительность, ски-пасс, комплекты проката, проживание и услуги гидов — итоговая сумма в сомах
+            пересчитывается мгновенно средствами CSS.
+          </p>
+        </div>
+      </div>
+
+      <div class="calc-layout calc-scope">
+        <!-- Controls -->
+        <div class="card card-pad">
+          <!-- 1. Duration -->
+          <div class="calc-group">
+            <div class="calc-group-title">
+              <span>1. Длительность поездки (на 1 гостя)</span>
+            </div>
+            <div class="pill-choice-grid">
+              <label class="pill-choice">
+                <input type="radio" name="calc-dur" id="dur-1" />
+                <span><strong>1 день</strong><small>без ночёвки</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-dur" id="dur-2" />
+                <span><strong>2 дня / 1 ночь</strong><small>уикенд</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-dur" id="dur-3" checked />
+                <span><strong>3 дня / 2 ночи</strong><small>оптимально</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-dur" id="dur-5" />
+                <span><strong>5 дней / 4 ночи</strong><small>полный сбор</small></span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 2. Ski Pass -->
+          <div class="calc-group">
+            <div class="calc-group-title">2. Ски-пасс (за каждый день катания)</div>
+            <div class="pill-choice-grid">
+              <label class="pill-choice">
+                <input type="radio" name="calc-pass" id="pass-none" />
+                <span><strong>Без ски-пасса</strong><small class="num">0 сом / день</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-pass" id="pass-halfday" />
+                <span><strong>Полдня (с 13:00)</strong><small class="num">1 700 сом / день</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-pass" id="pass-weekday" checked />
+                <span><strong>Дневной будни</strong><small class="num">2 400 сом / день</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-pass" id="pass-weekend" />
+                <span><strong>Выходной день</strong><small class="num">2 900 сом / день</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-pass" id="pass-alptour" />
+                <span><strong>Альп + Ратрак</strong><small class="num">4 200 сом / день</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-pass" id="pass-child" />
+                <span><strong>Детский (&lt;12 лет)</strong><small class="num">1 500 сом / день</small></span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 3. Equipment Rental (Multi-select checkboxes) -->
+          <div class="calc-group">
+            <div class="calc-group-title">3. Прокат снаряжения (за каждый день, можно несколько)</div>
+            <div class="addon-checks">
+              <label class="check-card">
+                <input type="checkbox" id="rent-ski-std" checked />
+                <span><strong>Лыжи «Стандарт»</strong><br /><span class="num" style="color: var(--ink-muted);">1 200 сом / день</span></span>
+              </label>
+              <label class="check-card">
+                <input type="checkbox" id="rent-ski-pro" />
+                <span><strong>Лыжи «Pro Freeride»</strong><br /><span class="num" style="color: var(--ink-muted);">1 900 сом / день</span></span>
+              </label>
+              <label class="check-card">
+                <input type="checkbox" id="rent-snowboard" />
+                <span><strong>Сноуборд комплект</strong><br /><span class="num" style="color: var(--ink-muted);">1 300 сом / день</span></span>
+              </label>
+              <label class="check-card">
+                <input type="checkbox" id="rent-skitour" />
+                <span><strong>Ски-тур комплект</strong><br /><span class="num" style="color: var(--ink-muted);">2 500 сом / день</span></span>
+              </label>
+              <label class="check-card">
+                <input type="checkbox" id="rent-alpinist" />
+                <span><strong>Альпинистский набор</strong><br /><span class="num" style="color: var(--ink-muted);">1 600 сом / день</span></span>
+              </label>
+              <label class="check-card">
+                <input type="checkbox" id="rent-avalanche" />
+                <span><strong>Лавинный комплект</strong><br /><span class="num" style="color: var(--ink-muted);">900 сом / день</span></span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 4. Stay -->
+          <div class="calc-group">
+            <div class="calc-group-title">4. Проживание (за каждую ночь выбранной программы)</div>
+            <div class="pill-choice-grid">
+              <label class="pill-choice">
+                <input type="radio" name="calc-stay" id="stay-none" />
+                <span><strong>Без проживания</strong><small class="num">0 сом / ночь</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-stay" id="stay-shelter" />
+                <span><strong>Альп-приют (место)</strong><small class="num">2 800 сом / ночь</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-stay" id="stay-yurt" checked />
+                <span><strong>Этно-юрта</strong><small class="num">8 500 сом / ночь</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-stay" id="stay-hotel" />
+                <span><strong>Горный отель</strong><small class="num">9 800 сом / ночь</small></span>
+              </label>
+              <label class="pill-choice">
+                <input type="radio" name="calc-stay" id="stay-chalet" />
+                <span><strong>Барн-шале «Ала-Тоо»</strong><small class="num">14 500 сом / ночь</small></span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 5. Addons -->
+          <div class="calc-group">
+            <div class="calc-group-title">5. Дополнительно (разово за поездку)</div>
+            <div class="addon-checks">
+              <label class="check-card">
+                <input type="checkbox" id="addon-instructor" />
+                <span><strong>Инструктор (2 часа)</strong><br /><span class="num" style="color: var(--ink-muted);">3 500 сом</span></span>
+              </label>
+              <label class="check-card">
+                <input type="checkbox" id="addon-guide" />
+                <span><strong>Альп-гид на восхождение</strong><br /><span class="num" style="color: var(--ink-muted);">9 500 сом</span></span>
+              </label>
+              <label class="check-card">
+                <input type="checkbox" id="addon-transfer" />
+                <span><strong>Трансфер (Бишкек/Каракол)</strong><br /><span class="num" style="color: var(--ink-muted);">3 500 сом</span></span>
+              </label>
+              <label class="check-card">
+                <input type="checkbox" id="addon-sauna" />
+                <span><strong>Горная баня на дровах</strong><br /><span class="num" style="color: var(--ink-muted);">4 000 сом</span></span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sticky Receipt with Pure CSS Counter Accumulation -->
+        <aside class="summary-box">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <span class="eyebrow" style="color: var(--accent-bright); margin: 0;">Смета поездки</span>
+            <span class="status-pill" style="background: rgba(56, 189, 248, 0.2); color: #bae6fd;">Валюта: KGS (сом)</span>
+          </div>
+          <h3 style="margin-top: 8px; font-size: 1.35rem;">Выбранные опции</h3>
+
+          <!-- Hidden Pure CSS Counter Accumulators (must precede #calc-total-value) -->
+          <div class="calc-accumulators" aria-hidden="true">
+            <!-- 5 possible days for per-day items -->
+            <span class="day-slot d1"><i class="acc-pass"></i><i class="acc-r-std"></i><i class="acc-r-pro"></i><i class="acc-r-snb"></i><i class="acc-r-tour"></i><i class="acc-r-alp"></i><i class="acc-r-av"></i></span>
+            <span class="day-slot d2"><i class="acc-pass"></i><i class="acc-r-std"></i><i class="acc-r-pro"></i><i class="acc-r-snb"></i><i class="acc-r-tour"></i><i class="acc-r-alp"></i><i class="acc-r-av"></i></span>
+            <span class="day-slot d3"><i class="acc-pass"></i><i class="acc-r-std"></i><i class="acc-r-pro"></i><i class="acc-r-snb"></i><i class="acc-r-tour"></i><i class="acc-r-alp"></i><i class="acc-r-av"></i></span>
+            <span class="day-slot d4"><i class="acc-pass"></i><i class="acc-r-std"></i><i class="acc-r-pro"></i><i class="acc-r-snb"></i><i class="acc-r-tour"></i><i class="acc-r-alp"></i><i class="acc-r-av"></i></span>
+            <span class="day-slot d5"><i class="acc-pass"></i><i class="acc-r-std"></i><i class="acc-r-pro"></i><i class="acc-r-snb"></i><i class="acc-r-tour"></i><i class="acc-r-alp"></i><i class="acc-r-av"></i></span>
+
+            <!-- 4 possible nights for accommodation -->
+            <span class="night-slot n1"><i class="acc-stay"></i></span>
+            <span class="night-slot n2"><i class="acc-stay"></i></span>
+            <span class="night-slot n3"><i class="acc-stay"></i></span>
+            <span class="night-slot n4"><i class="acc-stay"></i></span>
+
+            <!-- One-time addons -->
+            <i class="acc-a-inst"></i>
+            <i class="acc-a-guide"></i>
+            <i class="acc-a-trans"></i>
+            <i class="acc-a-sauna"></i>
+          </div>
+
+          <div class="summary-lines num">
+            <div class="summary-line line-dur-1"><span>Длительность</span><strong>1 день (без ночёвки)</strong></div>
+            <div class="summary-line line-dur-2"><span>Длительность</span><strong>2 дня / 1 ночь</strong></div>
+            <div class="summary-line line-dur-3"><span>Длительность</span><strong>3 дня / 2 ночи</strong></div>
+            <div class="summary-line line-dur-5"><span>Длительность</span><strong>5 дней / 4 ночи</strong></div>
+
+            <div class="summary-line line-pass-none"><span>Ски-пасс</span><strong>0 сом</strong></div>
+            <div class="summary-line line-pass-halfday"><span>Ски-пасс «Полдня»</span><strong>1 700 сом/дн</strong></div>
+            <div class="summary-line line-pass-weekday"><span>Ски-пасс «Будни»</span><strong>2 400 сом/дн</strong></div>
+            <div class="summary-line line-pass-weekend"><span>Ски-пасс «Выходной»</span><strong>2 900 сом/дн</strong></div>
+            <div class="summary-line line-pass-alptour"><span>Альп-пропуск + Ратрак</span><strong>4 200 сом/дн</strong></div>
+            <div class="summary-line line-pass-child"><span>Детский ски-пасс</span><strong>1 500 сом/дн</strong></div>
+
+            <div class="summary-line line-r-std"><span>Прокат: Лыжи «Стандарт»</span><strong>1 200 сом/дн</strong></div>
+            <div class="summary-line line-r-pro"><span>Прокат: Лыжи «Pro Freeride»</span><strong>1 900 сом/дн</strong></div>
+            <div class="summary-line line-r-snb"><span>Прокат: Сноуборд</span><strong>1 300 сом/дн</strong></div>
+            <div class="summary-line line-r-tour"><span>Прокат: Ски-тур</span><strong>2 500 сом/дн</strong></div>
+            <div class="summary-line line-r-alp"><span>Прокат: Альп-набор</span><strong>1 600 сом/дн</strong></div>
+            <div class="summary-line line-r-av"><span>Прокат: Лавинный набор</span><strong>900 сом/дн</strong></div>
+
+            <div class="summary-line line-stay-none"><span>Проживание</span><strong>0 сом</strong></div>
+            <div class="summary-line line-stay-shelter"><span>Альп-приют «Базовый»</span><strong>2 800 сом/ночь</strong></div>
+            <div class="summary-line line-stay-yurt"><span>Этно-юрта «Хан-Тенгри»</span><strong>8 500 сом/ночь</strong></div>
+            <div class="summary-line line-stay-hotel"><span>Номер «Горный отель»</span><strong>9 800 сом/ночь</strong></div>
+            <div class="summary-line line-stay-chalet"><span>Барн-шале «Ала-Тоо»</span><strong>14 500 сом/ночь</strong></div>
+
+            <div class="summary-line line-a-inst"><span>Инструктор (2 ч)</span><strong>+3 500 сом</strong></div>
+            <div class="summary-line line-a-guide"><span>Альп-гид</span><strong>+9 500 сом</strong></div>
+            <div class="summary-line line-a-trans"><span>Трансфер</span><strong>+3 500 сом</strong></div>
+            <div class="summary-line line-a-sauna"><span>Горная баня</span><strong>+4 000 сом</strong></div>
+          </div>
+
+          <div class="summary-total">
+            <span style="font-size: 1rem; color: rgba(255,255,255,0.8);">Итого к оплате</span>
+            <span class="total-amount num" id="calc-total-value" aria-live="polite"></span>
+          </div>
+
+          <div class="currency-note">
+            Расчёт выполняется мгновенно в кыргызских сомах (сом / KGS). Оплата на месте картой Элкарт, Visa/Mastercard,
+            по QR или наличными сомами.
+          </div>
+
+          <a href="#booking-modal" class="btn btn-primary" style="width: 100%;">
+            Оставить заявку на бронь
+          </a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SECTION: Route & FAQ (<details>/<summary> Pure HTML) -->
+  <section class="section section-alt" id="route">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Логистика и ответы на вопросы</span>
+          <h2>Как добраться и полезная информация</h2>
+        </div>
+      </div>
+
+      <div class="apres-grid">
+        <div class="card card-pad">
+          <h3 style="font-size: 1.15rem; margin-bottom: 14px;">Маршрут до базового лагеря (2 350 м)</h3>
+          <div class="route-steps">
+            <div class="route-step">
+              <span class="step-num num">1</span>
+              <div>
+                <strong>Бишкек → Балыкчы → Ущелье Ала-Тоо</strong>
+                <p style="margin: 4px 0 0; font-size: 0.86rem; color: var(--ink-muted);">
+                  Трасса через Боомское ущелье (асфальт до 1 950 м), далее 14 км расчищенного горного серпантина.
+                </p>
+              </div>
+            </div>
+            <div class="route-step">
+              <span class="step-num num">2</span>
+              <div>
+                <strong>Трансфер курорта на полноприводных микроавтобусах</strong>
+                <p style="margin: 4px 0 0; font-size: 0.86rem; color: var(--ink-muted);">
+                  Ежедневный выезд из Бишкека в 06:30 (от Цирка) и из Каракола в 08:00. Стоимость — <strong class="num">3 500 сом</strong> за машину или <strong class="num">900 сом</strong> за место.
+                </p>
+              </div>
+            </div>
+            <div class="route-step">
+              <span class="step-num num">3</span>
+              <div>
+                <strong>Парковка и станция цепей противоскольжения</strong>
+                <p style="margin: 4px 0 0; font-size: 0.86rem; color: var(--ink-muted);">
+                  Охраняемая стоянка на 180 авто у подножия гондолы — <strong class="num">200 сом / сутки</strong> (для гостей отеля и шале бесплатно).
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card card-pad">
+          <h3 style="font-size: 1.15rem; margin-bottom: 14px;">Частые вопросы (нажмите, чтобы открыть)</h3>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>В какой валюте принимается оплата на курорте?</summary>
+              <p>Все расчёты на территории курорта и альплагеря ведутся исключительно в кыргызских сомах (KGS). Доступна оплата наличными сомами, картами Элкарт, Visa, Mastercard и по QR-коду (MBank, O!Деньги, Optima).</p>
+            </details>
+            <details class="faq-item">
+              <summary>Нужна ли акклиматизация перед выходом на 3 450–4 150 м?</summary>
+              <p>Для обычного катания по трассам с 3 450 м специальная акклиматизация не требуется. Для альпинистских восхождений выше 3 800 м мы рекомендуем 1 ночь в базовом приюте (2 350 м) и прогулку на плато 2 850 м.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Можно ли взять альпинистское снаряжение без опыта?</summary>
+              <p>Да, на ледодроме «Хрустальный каскад» и маршруте 1Б на пик Учитель гид перед стартом проводит подробный 40-минутный инструктаж по работе в кошках, с ледорубом и верёвкой.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Есть ли связь и интернет на вершине и в лагере?</summary>
+              <p>На базе 2 350 м работает скоростной Wi-Fi в шале, отеле и приюте, а также уверенный приём 4G вдоль всей гондолы и на пике Панорама 3 450 м.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pure CSS Modal via :target -->
+  <div class="modal-backdrop" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <a href="#calculator" class="modal-close" aria-label="Закрыть окно">&times;</a>
+      <span class="eyebrow">Предварительная заявка</span>
+      <h3 id="modalTitle" style="font-size: 1.35rem; margin-bottom: 10px;">Бронирование в сомах</h3>
+      <p style="font-size: 0.9rem; color: var(--ink-muted); margin-top: 0;">
+        Оставьте контактные данные — администратор базового лагеря свяжется с вами в WhatsApp / Telegram в течение
+        15 минут и зафиксирует бронь в сомах.
+      </p>
+
+      <form action="#booking-sent" method="get" style="display: flex; flex-direction: column; gap: 12px;">
+        <div class="field">
+          <label for="guestName">Ваше имя</label>
+          <input type="text" id="guestName" name="name" placeholder="Например, Азамат Токтосунов" required />
+        </div>
+        <div class="field">
+          <label for="guestPhone">Телефон / WhatsApp</label>
+          <input type="tel" id="guestPhone" name="phone" placeholder="+996 555 123 456" required />
+        </div>
+        <div class="field">
+          <label for="guestDates">Желаемые даты заезда</label>
+          <input type="text" id="guestDates" name="dates" placeholder="Например, 15–18 декабря" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Pure CSS Confirmation Modal -->
+  <div class="modal-backdrop" id="booking-sent" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <a href="#calculator" class="modal-close" aria-label="Закрыть окно">&times;</a>
+      <span class="eyebrow" style="color: var(--green);">Заявка оформлена</span>
+      <h3 style="font-size: 1.35rem; margin-bottom: 10px;">Спасибо! Мы получили ваш запрос</h3>
+      <p style="font-size: 0.92rem; color: var(--ink-muted);">
+        Дежурный администратор «Ала-Тоо Альп» проверит наличие шале или мест в приюте и пришлёт подтверждение со счётом
+        в кыргызских сомах (KGS).
+      </p>
+      <a href="#calculator" class="btn btn-primary" style="width: 100%; margin-top: 8px;">Вернуться на сайт</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 style="font-size: 1.05rem;">АЛА-ТОО АЛЬП</h4>
+          <p style="margin: 0 0 12px;">
+            Горнолыжный курорт и альпинистский базовый лагерь. Ущелье Ала-Тоо, Тянь-Шань, Кыргызская Республика.
+          </p>
+          <p class="num" style="margin: 0; color: #fff;">Дежурный спасатель и гид: +996 (555) 800-345</p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <a href="#home">Главная</a>
+          <a href="#slopes">Трассы и подъёмники</a>
+          <a href="#alpine">Альпинизм</a>
+          <a href="#rental">Прокат снаряжения</a>
+        </div>
+        <div>
+          <h4>Отдых и сервис</h4>
+          <a href="#stays">Проживание</a>
+          <a href="#weather">Погода и веб-камеры</a>
+          <a href="#apres">Кухня и баня</a>
+          <a href="#calculator">Калькулятор в сомах</a>
+        </div>
+        <div>
+          <h4>Координаты</h4>
+          <p class="num" style="margin: 0 0 6px;">42.4125° N, 78.4810° E</p>
+          <p style="margin: 0;">Высота базы: 2 350 м над у.м.</p>
+          <p style="margin: 6px 0 0;">Все цены указаны в KGS (сом)</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Горнолыжный курорт и альплагерь «Ала-Тоо Альп»</span>
+        <span>Работает на чистом HTML + CSS · Расчёт в кыргызских сомах (сом)</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
